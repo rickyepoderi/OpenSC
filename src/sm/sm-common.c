@@ -128,7 +128,7 @@ DES_3cbc_encrypt(sm_des_cblock *input, sm_des_cblock *output, long length,
 /* The single-DES algorithm is not available in the default provider anymore
  * so we need to load the legacy provider. This is not done on the application
  * start, but only as needed */
-OSSL_PROVIDER *legacy_provider = NULL;
+static OSSL_PROVIDER *legacy_provider = NULL;
 #endif
 
 
