@@ -224,6 +224,9 @@ int main(int argc, char* argv[])
 
 dnie_tool_end:
 	if (card) {
+		if (opt_pin) {
+			sc_logout(card);
+		}
 		/*  sc_lock  and  sc_connect_card  in  util_connect_card  */
 		sc_unlock(card);
 		sc_disconnect_card(card);
